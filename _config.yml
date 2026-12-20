@@ -4,3 +4,6 @@ description: "Junteng Liu's academic homepage"
 url: https://shelladministrator.github.io
 baseurl: "/LJT-Homepage"
 repository: "ShellAdministrator/LJT-Homepage"
+locale                   : "en-US"
+site_theme               : "default"
+title_separator          : "-"
